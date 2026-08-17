@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /go/
+
+Sitemap: https://tapabc.krepkiy.dev/sitemap-index.xml
